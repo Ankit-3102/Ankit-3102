@@ -1,5 +1,11 @@
-# Ankit
-Hello, I'm Ankit, a passionate B.Tech student specializing in Computer Science and Engineering at KCC Institute of Technology and Management. With a keen interest in Cyber Security, I am eager to apply my skills in coding, problem-solving, and teamwork to real-world projects.
+# Hi, I'm Ankit 👋
+
+I'm a B.Tech Computer Science student interested in technology and software development.
+
+- 💻 Exploring AI/ML and Frontend Development.
+- 🔐 Interested in Cybersecurity and Ethical Hacking.
+- 🚀 Learning new technologies and building practical projects.
+- 📚 Always curious to learn and improve my skills.
 
 
 ## 🛠️ Languages
